@@ -53,6 +53,8 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
     - I cannot see who is on someone else’s list
     - I cannot see whose lists someone else is on
 - Follower or friend count
+- Groups
+- User-defined contexts
 
 
 ## Proposed business model
@@ -81,6 +83,12 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
 - The payment is explicitly and transparently described as “defraying operating costs.”
     - My goal is to become a __multi-thousandaire__ with this idea
 - The payment fee is contingent on operating cost. __As the site grows, it will cost more to join.__
+    - My naïve assumption is that this will prove an incentive to *get in early while it’s cheap*
+    - We can show in realtime how quickly the cost to join is inflating
+- Alternative payment models:
+    - micropayment per post?
+    - one-time signup fee (the old Pinboard model)?
+    - nontargeted advertising? Free only?
 - Paid users can do everything free users can, and also:
     - Post messages
 
@@ -105,3 +113,16 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
 - I can report abusive individuals to an individual with the ability to censure or remove those individuals
 - `important TODO` There is a clearly written Code of Conduct, and public policies for reporting and escalation
 
+
+## Aims for data privacy
+
+I am avoiding committing to any explicit privacy or data security policy. At a minimum I would expect:
+
+- data is stored on servers in the United States
+- users’ personal information is not publicly available
+- there is no exposed social graph
+- no user data is sold to third parties
+- any on-site advertising uses some generic model that does not collect any personal data (if such a model even exists…)
+- there is no expectation that messages are *entirely* private; as with any computer text it may be copy/pasted or captured in a screenshot
+- deleted data including profiles are permanently deleted, perhaps with some short grace period for recovery
+- encryption is not anticipated
