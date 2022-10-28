@@ -71,8 +71,7 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
    - provide personal data about themselves (create a bio)
    - invite other users
    - find other users to connect with `(mechanism TK)`
-   - apply contexts to people on their people lists
-   - browse lists
+   - apply contexts to people on their lists
 
 
 ### Paid users
