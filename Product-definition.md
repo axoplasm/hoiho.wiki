@@ -16,10 +16,7 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
     - birthday
     - some descriptive text (a bio)
     - an avatar photo
-- I can collect a __list of people I know__, and some of their personal data such as:
-    - name
-    - contact info
-    - birthday
+- I can collect a __list of people I know__, and see some of their personal data as they choose to share it
 - I can __apply social contexts__ to each individual on that list. For example, any one individual might be familiar to me from one or more contexts such as:
     - work
     - school
@@ -63,8 +60,8 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
 ### Pilot period
 
 - The pilot user base will all be individuals invited personally by me to join
-- Pilot users can invite `[tk]` other individuals
-- The pilot period is over when we judge that the user base generates `[tk]` messages/day.
+- Pilot users can invite `[number tk]` other individuals
+- The pilot period is over when we judge that the user base generates `[number tk]` messages/day.
 
 
 ### Free users
