@@ -1,1 +1,1 @@
-Welcome to the hoiho wiki!
+- [Proposed product definition](https://github.com/axoplasm/hoiho/wiki/Product-definition)
