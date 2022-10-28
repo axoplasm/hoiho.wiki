@@ -1,5 +1,3 @@
-# Hoiho product definition
-
 Hoiho is the *codename* for a __paid__ personal social graph and micropublishing (“posting”) service. Conceptually it is a __contact book on steroids__ crossed with a __replacement for annual holiday letters__. 
 
 
