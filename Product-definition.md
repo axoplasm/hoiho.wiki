@@ -28,11 +28,11 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
 - *(… these __contexts are pre-defined__; I don’t need to manually curate them)*
 - People on my list know they have been added to my list.
 - People on my list cannot see what context(s) I have applied to them.
-- I can choose which personal data are visible to any context. (For example, only people in my “Family” context can see my birthday.)
-- The people on my list have symmetrical abilities to me (I may apply the contexts of friends and neighborhood to Alice, but she may have applied the contexts of school and neighborhood to me.)
+- I can choose which personal data are visible to any context. (For example, only people in my *Family* context can see my birthday.)
+- The people on my list have symmetrical abilities to me (I may apply the contexts of *Friends* and *Neighborhood* to Alice, but she may have applied the contexts of *School* and *Neighborhood* to me.)
 - I can create __small messages__ that I share with some or all of my people list.
-    - I can choose which contexts these small messages are published to.
-    - I can choose who sees my messages — *only people on my list can see my messages*
+    - I can choose which contexts these small messages are published to. For example I can publish a message to my *Family* and *Religious group* contexts; someone on my list who is only in my *Friends* context cannot see that message.
+    - No messages are public — only people on my list can see my messages
     - The messages can include media such as photos
     - I can delete my published messages manually
     - I can change the contexts to which they are published, after they are published
