@@ -40,7 +40,7 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
 - I can see __a list of messages__ created by people on my list.
     - I __never__ see messages by people who are not on my list
     - I can __filter__ that list by context (show only messages by people I know from school)
-- I can support the service by __paying real money__ for it
+- I can support the service by __paying my own money__ for it (“if you’re not paying for it, you’re the product.”)
 
 
 ### Explicitly not in v.1
@@ -89,7 +89,7 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
 - Alternative payment models:
     - micropayment per post?
     - one-time signup fee (the old Pinboard model)?
-    - nontargeted advertising? Free only?
+    - nontargeted advertising? (yuck)
 - Paid users can do everything free users can, and also:
     - Post messages
 
