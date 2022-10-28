@@ -40,6 +40,7 @@ The itch we need to scratch is __maintaining our social networks without sacrifi
 - I can see __a list of messages__ created by people on my list.
     - I __never__ see messages by people who are not on my list
     - I can __filter__ that list by context (show only messages by people I know from school)
+- I can support the service by __paying real money__ for it
 
 
 ### Explicitly not in v.1
